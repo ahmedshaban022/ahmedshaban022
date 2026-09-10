@@ -1,27 +1,80 @@
-# 💫 🧑‍💻 About Me:
-🛠️ I’m currently working on<br><br>Building scalable and high-performance web applications using React (Next.js) and NestJS, focusing on clean architecture and reusability.<br><br>🤝 I’m looking to collaborate on<br><br>Full-stack projects, modern SaaS platforms, or any open-source tools built with MERN, Next.js, or NestJS.<br><br>💡 I’m looking for help with<br><br>Expanding backend scalability and exploring advanced DevOps and CI/CD pipelines for production-grade apps.<br><br>🌱 I’m currently learning<br><br>Microservices architecture, GraphQL, and Cloud deployment (AWS & Docker).<br><br>💬 Ask me about<br><br>Frontend development with React, building APIs with NestJS, or architecting full-stack applications that blend performance with elegant UI/UX.<br><br>⚡ Fun fact<br><br>I love turning ideas into pixel-perfect interfaces and constantly challenge myself to make apps faster, smarter, and cleaner.
+<p align="center">
+  <img src="./assets/profile-banner.svg" width="100%" alt="Ahmed Shabaan — Front-End Engineer" />
+</p>
 
+<p align="center">
+  <a href="https://ahmed-shaban.vercel.app"><strong>Portfolio</strong></a> ·
+  <a href="https://www.linkedin.com/in/ahmed-shaban-1756b5227"><strong>LinkedIn</strong></a> ·
+  <a href="mailto:ahmedshaban.ua007@gmail.com"><strong>Email</strong></a>
+</p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ahmed-shaban-1756b5227)
+## Hello, I'm Ahmed
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Ant-Design](https://img.shields.io/badge/-AntDesign-%230170FE?style=for-the-badge&logo=ant-design&logoColor=white) ![Apollo-GraphQL](https://img.shields.io/badge/-ApolloGraphQL-311C87?style=for-the-badge&logo=apollo-graphql) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Bun](https://img.shields.io/badge/Bun-%23000000.svg?style=for-the-badge&logo=bun&logoColor=white) ![Chakra](https://img.shields.io/badge/chakra-%234ED1C5.svg?style=for-the-badge&logo=chakraui&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![Radix UI](https://img.shields.io/badge/radix%20ui-161618.svg?style=for-the-badge&logo=radix-ui&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![Strapi](https://img.shields.io/badge/strapi-%232E7EEA.svg?style=for-the-badge&logo=strapi&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Babel](https://img.shields.io/badge/Babel-F9DC3e?style=for-the-badge&logo=babel&logoColor=black) ![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=for-the-badge&logo=riotgames&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![AMD](https://img.shields.io/badge/AMD-%23000000.svg?style=for-the-badge&logo=amd&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=ahmedshaban022&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=ahmedshaban022&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedshaban022&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+I’m a **Front-End Engineer with 3+ years of experience** building production web applications with React, Next.js, and TypeScript.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=ahmedshaban022&theme=radical&no-frame=true&no-bg=true&margin-w=4)
+I turn complex workflows into fast, accessible interfaces backed by maintainable component systems. I also work comfortably across Node.js and NestJS APIs when a product needs end-to-end ownership.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=radical)
+- 🏥 Currently building medical procurement and maintenance workflows at **HUDHUD IT**
+- ⚡ Improved load time by **35% across three production applications** at Lookfindr
+- 🌍 Delivered a bilingual CRM with PayTabs integration for **20+ salon branches**
+- 🤝 Open to front-end roles and product-focused collaborations
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=ahmedshaban022&limit=5&theme=dark&combine_all_yearly_contributions=true)
+## Selected work
 
----
-[![](https://visitcount.itsvg.in/api?id=ahmedshaban022&icon=2&color=2)](https://visitcount.itsvg.in)
+### 🚢 [Shipshape](https://github.com/ahmedshaban022/ua-ach)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+A focused accessibility release checklist that helps frontend teams work through 15 practical checks across structure, interaction, content, and resilience.
+
+`Next.js` `React` `TypeScript` `Accessibility` `CI/CD`
+
+[Try the live app →](https://ahmedshaban022.github.io/ua-ach/)
+
+### 📰 [RSS Feed Parser](https://github.com/ahmedshaban022/rss-parser)
+
+A browser-based RSS workspace for parsing RSS 2.0, Atom, and custom XML feeds, editing article data inline, tracking changes, and exporting updated XML.
+
+`Next.js` `React` `TypeScript` `Tailwind CSS` `XML`
+
+[Try the live app →](https://rss-parser-xi.vercel.app)
+
+## Recent impact
+
+| Role | Contribution |
+|---|---|
+| **Front-End Developer · HUDHUD IT** | Building a React and TypeScript platform for medical-equipment maintenance and procurement, including role-based ticket lifecycles and complex status workflows. |
+| **Front-End Developer · Lookfindr** | Improved load time by 35% across three apps and delivered a bilingual CRM with payment integration for more than 20 salon branches. |
+
+## Core toolkit
+
+**Frontend**<br>
+![React](https://img.shields.io/badge/React-0B1830?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-0B1830?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-0B1830?style=flat-square&logo=typescript&logoColor=3178C6)
+![TanStack Query](https://img.shields.io/badge/TanStack_Query-0B1830?style=flat-square&logo=reactquery&logoColor=FF4154)
+![Zustand](https://img.shields.io/badge/Zustand-0B1830?style=flat-square&logo=react&logoColor=CFA46C)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-0B1830?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
+
+**Full-stack & delivery**<br>
+![Node.js](https://img.shields.io/badge/Node.js-0B1830?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
+![NestJS](https://img.shields.io/badge/NestJS-0B1830?style=flat-square&logo=nestjs&logoColor=E0234E)
+![MongoDB](https://img.shields.io/badge/MongoDB-0B1830?style=flat-square&logo=mongodb&logoColor=47A248)
+![GraphQL](https://img.shields.io/badge/GraphQL-0B1830?style=flat-square&logo=graphql&logoColor=E10098)
+![Docker](https://img.shields.io/badge/Docker-0B1830?style=flat-square&logo=docker&logoColor=2496ED)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0B1830?style=flat-square&logo=githubactions&logoColor=2088FF)
+
+## How I work
+
+```text
+Product UI      Responsive, accessible interfaces with careful visual detail
+Architecture    Reusable components, predictable state, and typed data flows
+Performance     Web Vitals, Lighthouse, bundle analysis, and pragmatic profiling
+Quality         Jest, React Testing Library, Playwright/Cypress, and CI checks
+```
+
+## Let's build something useful
+
+I’m interested in teams that care about thoughtful product engineering, clean systems, and software that genuinely helps people.
+
+<p align="center">
+  <a href="mailto:ahmedshaban.ua007@gmail.com"><strong>Start a conversation →</strong></a>
+</p>

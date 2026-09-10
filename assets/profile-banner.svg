@@ -1,0 +1,51 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="56" y1="20" x2="1120" y2="310" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#07111F"/>
+      <stop offset="0.52" stop-color="#0B1830"/>
+      <stop offset="1" stop-color="#111036"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="68" y1="78" x2="620" y2="260" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#37E6FF"/>
+      <stop offset="0.52" stop-color="#6A8CFF"/>
+      <stop offset="1" stop-color="#B46CFF"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(970 95) rotate(145) scale(390 260)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6B5CFF" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#6B5CFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="320" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="28" fill="url(#glow)"/>
+  <path d="M0 250C228 196 355 338 600 270C831 206 967 177 1200 220V320H0V250Z" fill="#0B2340" fill-opacity="0.42"/>
+  <circle cx="1035" cy="58" r="112" fill="#2DE2E6" fill-opacity="0.08" filter="url(#blur)"/>
+
+  <g opacity="0.44" stroke="#4FDFF1">
+    <path d="M850 79H1022L1075 132V238H905L850 183V79Z"/>
+    <path d="M881 108H1000L1043 150V208H925L881 166V108Z"/>
+    <circle cx="850" cy="79" r="5" fill="#4FDFF1"/>
+    <circle cx="1075" cy="238" r="5" fill="#8C72FF" stroke="#8C72FF"/>
+    <path d="M818 238H768V205H714" stroke-dasharray="7 8"/>
+    <circle cx="714" cy="205" r="4" fill="#4FDFF1"/>
+  </g>
+
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="72" y="78" fill="#8EA5C5" font-size="19" font-weight="600" letter-spacing="4">FRONT-END ENGINEER</text>
+    <text x="68" y="157" fill="#F4F8FF" font-size="58" font-weight="760">Ahmed Shabaan</text>
+    <rect x="70" y="183" width="500" height="4" rx="2" fill="url(#accent)"/>
+    <text x="70" y="231" fill="#B9C7DA" font-size="23">React · Next.js · TypeScript · Full-stack fluency</text>
+    <text x="70" y="270" fill="#7891AF" font-size="17">Building fast, accessible interfaces for real products.</text>
+  </g>
+
+  <g transform="translate(920 129)" stroke="url(#accent)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-58 9L-92 42L-58 75"/>
+    <path d="M58 9L92 42L58 75"/>
+    <path d="M24 -6L-22 91"/>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="318" rx="27" stroke="white" stroke-opacity="0.10" stroke-width="2"/>
+</svg>
