@@ -21,28 +21,37 @@ I turn complex workflows into fast, accessible interfaces backed by maintainable
 
 ## Selected work
 
-### 🚢 [Shipshape](https://github.com/ahmedshaban022/ua-ach)
+### 🏥 [HUDEX - Medical Equipment Operations](https://apps.apple.com/eg/app/hudex/id6760600624)
 
-A focused accessibility release checklist that helps frontend teams work through 15 practical checks across structure, interaction, content, and resilience.
+A medical-equipment maintenance and procurement platform for clinics and hospitals. I build responsive, type-safe workflows for ticket lifecycles, role-based operations, status transitions, and administrative dashboards.
 
-`Next.js` `React` `TypeScript` `Accessibility` `CI/CD`
+`React` `TypeScript` `Zustand` `TanStack Query` `shadcn/ui` `Tailwind CSS`
 
-[Try the live app →](https://ahmedshaban022.github.io/ua-ach/)
+[View the product →](https://apps.apple.com/eg/app/hudex/id6760600624)
 
-### 📰 [RSS Feed Parser](https://github.com/ahmedshaban022/rss-parser)
+### ✂️ [Lookfindr Salon Management](https://app.lookfindr.com)
 
-A browser-based RSS workspace for parsing RSS 2.0, Atom, and custom XML feeds, editing article data inline, tracking changes, and exporting updated XML.
+A bilingual salon CRM used across more than 20 branches. I delivered core calendar experiences, scalable Redux state, Google Maps integration, and PayTabs payment flows while helping improve initial load time by 35% across three apps.
 
-`Next.js` `React` `TypeScript` `Tailwind CSS` `XML`
+`React` `TypeScript` `Redux Toolkit` `PayTabs` `Google Maps` `i18n`
 
-[Try the live app →](https://rss-parser-xi.vercel.app)
+[View the live CRM →](https://app.lookfindr.com)
+
+### 🚘 [AutoService CRM](https://autoservice-production.netlify.app)
+
+A full-stack automotive service platform with administrative dashboards, REST APIs, scalable client-side state, dynamic mapping, and distance tracking.
+
+`React` `Material UI` `Node.js` `Express` `MongoDB` `Google Maps`
+
+[View the live app →](https://autoservice-production.netlify.app) · [Backend repository →](https://github.com/ahmedshaban022/autoservice-backend-project)
 
 ## Recent impact
 
 | Role | Contribution |
 |---|---|
 | **Front-End Developer · HUDHUD IT** | Building a React and TypeScript platform for medical-equipment maintenance and procurement, including role-based ticket lifecycles and complex status workflows. |
-| **Front-End Developer · Lookfindr** | Improved load time by 35% across three apps and delivered a bilingual CRM with payment integration for more than 20 salon branches. |
+| **Front-End Developer · Naya Al Elm (Lookfindr)** | Improved initial load time by 35% across three apps through code splitting and lazy loading; delivered calendar, mapping, localization, and PayTabs flows for a CRM used by 20+ salon branches. |
+| **Full-Stack Developer · AutoService** | Developed MERN applications and admin dashboards, built REST APIs, managed scalable client state with Redux Toolkit and Context, and integrated Google Maps for dynamic mapping and distance tracking. |
 
 ## Core toolkit
 
