@@ -1,89 +1,72 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" width="100%" alt="Ahmed Shabaan — Front-End Engineer" />
+  <img src="./assets/profile-banner.svg" width="100%" alt="Ahmed Shaban (أحمد شعبان), front-end engineer shipping with AI agents" />
 </p>
+
+I'm a front-end engineer with 4+ years of experience shipping production apps in **React, Next.js and TypeScript**, many of them bilingual in Arabic and English. I work with AI agents every day: they write a lot of the code, and I own the spec, the review and the result.
+
+**[Portfolio](https://ahmed-shaban.vercel.app)** &nbsp;|&nbsp; **[LinkedIn](https://www.linkedin.com/in/ahmed-shaban-1756b5227)** &nbsp;|&nbsp; **[Email](mailto:ahmedshaban.ua007@gmail.com)** &nbsp;|&nbsp; Open to remote front-end roles
+
+## How I ship with AI agents
 
 <p align="center">
-  <a href="https://ahmed-shaban.vercel.app"><strong>Portfolio</strong></a> ·
-  <a href="https://www.linkedin.com/in/ahmed-shaban-1756b5227"><strong>LinkedIn</strong></a> ·
-  <a href="mailto:ahmedshaban.ua007@gmail.com"><strong>Email</strong></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/agent-workflow-dark.svg" />
+    <img src="./assets/agent-workflow-light.svg" width="100%" alt="Workflow: I write the spec and approve the plan. Claude Code, Codex and Cursor do the work on parallel branches. I review the diffs, run the tests and ship." />
+  </picture>
 </p>
 
-## Hello, I'm Ahmed
+Every feature starts as a written spec, usually with GitHub Spec Kit. Agents plan and implement it, and nothing ships until I've reviewed the diff and the tests pass.
 
-I’m a **Front-End Engineer with 3+ years of experience** building production web applications with React, Next.js, and TypeScript.
+## Agentic engineering
 
-I turn complex workflows into fast, accessible interfaces backed by maintainable component systems. I also work comfortably across Node.js and NestJS APIs when a product needs end-to-end ownership.
-
-- 🏥 Currently building medical procurement and maintenance workflows at **HUDHUD IT**
-- ⚡ Improved load time by **35% across three production applications** at Lookfindr
-- 🌍 Delivered a bilingual CRM with PayTabs integration for **20+ salon branches**
-- 🤝 Open to front-end roles and product-focused collaborations
+- **Issue-to-PR workflow:** a GitHub Actions setup I built where an approved issue goes to Claude Code or Codex and comes back as a draft pull request. Agents run sandboxed with read-only tokens, and it's designed so a human approves every merge.
+- **UA-Track:** a desktop app for tasks and project docs, built with Tauri. Its MCP server lets an AI client work with the same tasks and docs I see in the app.
+- **Agent skills:** a library of 28 skills that teach coding agents my standards for RTL layouts, auth reviews, safe database changes, SEO and more.
+- **[Resume Builder](https://ua-resume-builder.vercel.app/builder):** ATS-friendly resumes with live preview and LLM-assisted writing.
+- **[UA Whiteboard](https://ua-whiteboard.vercel.app/):** a whiteboard and UML tool that can generate diagrams with an LLM.
 
 ## Selected work
 
-### 🏥 [HUDEX - Medical Equipment Operations](https://apps.apple.com/eg/app/hudex/id6760600624)
+**[Aqar Georgia](https://www.aqargeorgia.com/), real estate platform**<br>
+Arabic, English and German site for buying property in Batumi and Tbilisi. Scored 100 for performance, SEO and best practices on mobile PageSpeed Insights.<br>
+<sub>Next.js, i18n, RTL, Core Web Vitals</sub>
 
-A medical-equipment maintenance and procurement platform for clinics and hospitals. I build responsive, type-safe workflows for ticket lifecycles, role-based operations, status transitions, and administrative dashboards.
+**[HUDEX](https://apps.apple.com/eg/app/hudex/id6760600624), medical equipment operations**<br>
+Maintenance and procurement workflows for clinics and hospitals, with role-based ticket lifecycles and admin dashboards. [Read the case study](https://ahmed-shaban.vercel.app/projects/medical-equipment-maintenance).<br>
+<sub>React, TypeScript, Zustand, TanStack Query, shadcn/ui</sub>
 
-`React` `TypeScript` `Zustand` `TanStack Query` `shadcn/ui` `Tailwind CSS`
+**[Lookfindr](https://app.lookfindr.com), salon management CRM**<br>
+Calendar, maps and PayTabs payments for a bilingual CRM used by 20+ salon branches. Cut initial load time by 35% across three apps.<br>
+<sub>React, TypeScript, Redux Toolkit, Google Maps</sub>
 
-[View the product →](https://apps.apple.com/eg/app/hudex/id6760600624)
+I also build small browser tools for front-end teams, including [UA RTL Audit](https://github.com/ahmedshaban022/ua-rtl-audit), which flips any page to RTL and finds its direction bugs, and [UA Bug Reporter](https://github.com/ahmedshaban022/ua-bug-reporter), which turns a broken page into a ready-to-paste report.
 
-### ✂️ [Lookfindr Salon Management](https://app.lookfindr.com)
+## Toolkit
 
-A bilingual salon CRM used across more than 20 branches. I delivered core calendar experiences, scalable Redux state, Google Maps integration, and PayTabs payment flows while helping improve initial load time by 35% across three apps.
+**Front end**<br>
+![React](https://img.shields.io/badge/React-2438D6?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-2438D6?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-2438D6?style=flat-square&logo=typescript&logoColor=white)
+![TanStack Query](https://img.shields.io/badge/TanStack_Query-2438D6?style=flat-square&logo=reactquery&logoColor=white)
+![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-2438D6?style=flat-square&logo=redux&logoColor=white)
+![Zustand](https://img.shields.io/badge/Zustand-2438D6?style=flat-square)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-2438D6?style=flat-square&logo=tailwindcss&logoColor=white)
+![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-2438D6?style=flat-square&logo=shadcnui&logoColor=white)
 
-`React` `TypeScript` `Redux Toolkit` `PayTabs` `Google Maps` `i18n`
+**AI and agents**<br>
+![Claude Code](https://img.shields.io/badge/Claude_Code-2438D6?style=flat-square&logo=claude&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-2438D6?style=flat-square)
+![Cursor](https://img.shields.io/badge/Cursor-2438D6?style=flat-square&logo=cursor&logoColor=white)
+![OpenCode](https://img.shields.io/badge/OpenCode-2438D6?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-2438D6?style=flat-square&logo=modelcontextprotocol&logoColor=white)
+![GitHub Spec Kit](https://img.shields.io/badge/Spec_Kit-2438D6?style=flat-square&logo=github&logoColor=white)
 
-[View the live CRM →](https://app.lookfindr.com)
-
-### 🚘 [AutoService CRM](https://autoservice-production.netlify.app)
-
-A full-stack automotive service platform with administrative dashboards, REST APIs, scalable client-side state, dynamic mapping, and distance tracking.
-
-`React` `Material UI` `Node.js` `Express` `MongoDB` `Google Maps`
-
-[View the live app →](https://autoservice-production.netlify.app) · [Backend repository →](https://github.com/ahmedshaban022/autoservice-backend-project)
-
-## Recent impact
-
-| Role | Contribution |
-|---|---|
-| **Front-End Developer · HUDHUD IT** | Building a React and TypeScript platform for medical-equipment maintenance and procurement, including role-based ticket lifecycles and complex status workflows. |
-| **Front-End Developer · Naya Al Elm (Lookfindr)** | Improved initial load time by 35% across three apps through code splitting and lazy loading; delivered calendar, mapping, localization, and PayTabs flows for a CRM used by 20+ salon branches. |
-| **Full-Stack Developer · AutoService** | Developed MERN applications and admin dashboards, built REST APIs, managed scalable client state with Redux Toolkit and Context, and integrated Google Maps for dynamic mapping and distance tracking. |
-
-## Core toolkit
-
-**Frontend**<br>
-![React](https://img.shields.io/badge/React-0B1830?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-0B1830?style=flat-square&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-0B1830?style=flat-square&logo=typescript&logoColor=3178C6)
-![TanStack Query](https://img.shields.io/badge/TanStack_Query-0B1830?style=flat-square&logo=reactquery&logoColor=FF4154)
-![Zustand](https://img.shields.io/badge/Zustand-0B1830?style=flat-square&logo=react&logoColor=CFA46C)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-0B1830?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
-
-**Full-stack & delivery**<br>
-![Node.js](https://img.shields.io/badge/Node.js-0B1830?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
-![NestJS](https://img.shields.io/badge/NestJS-0B1830?style=flat-square&logo=nestjs&logoColor=E0234E)
-![MongoDB](https://img.shields.io/badge/MongoDB-0B1830?style=flat-square&logo=mongodb&logoColor=47A248)
-![GraphQL](https://img.shields.io/badge/GraphQL-0B1830?style=flat-square&logo=graphql&logoColor=E10098)
-![Docker](https://img.shields.io/badge/Docker-0B1830?style=flat-square&logo=docker&logoColor=2496ED)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0B1830?style=flat-square&logo=githubactions&logoColor=2088FF)
-
-## How I work
-
-```text
-Product UI      Responsive, accessible interfaces with careful visual detail
-Architecture    Reusable components, predictable state, and typed data flows
-Performance     Web Vitals, Lighthouse, bundle analysis, and pragmatic profiling
-Quality         Jest, React Testing Library, Playwright/Cypress, and CI checks
-```
-
-## Let's build something useful
-
-I’m interested in teams that care about thoughtful product engineering, clean systems, and software that genuinely helps people.
-
-<p align="center">
-  <a href="mailto:ahmedshaban.ua007@gmail.com"><strong>Start a conversation →</strong></a>
-</p>
+**Back end and delivery**<br>
+![Node.js](https://img.shields.io/badge/Node.js-2438D6?style=flat-square&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-2438D6?style=flat-square&logo=nestjs&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-2438D6?style=flat-square&logo=mongodb&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-2438D6?style=flat-square&logo=graphql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2438D6?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2438D6?style=flat-square&logo=githubactions&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-2438D6?style=flat-square&logo=jest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2438D6?style=flat-square)
