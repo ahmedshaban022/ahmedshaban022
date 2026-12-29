@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner-animated.svg" width="100%" alt="Ahmed Shaban (أحمد شعبان), front-end engineer shipping with AI agents" />
+  <img src="./assets/profile-banner.svg" width="100%" alt="Ahmed Shaban, front-end engineer" />
 </p>
 
 I'm a front-end engineer with 4+ years of experience shipping production apps in **React, Next.js and TypeScript**, many of them bilingual in Arabic and English. I work with AI agents every day: they write a lot of the code, and I own the spec, the review and the result.
@@ -9,10 +9,7 @@ I'm a front-end engineer with 4+ years of experience shipping production apps in
 ## How I ship with AI agents
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/agent-workflow-dark.svg" />
-    <img src="./assets/agent-workflow-light.svg" width="100%" alt="Workflow: I write the spec and approve the plan. Claude Code, Codex and Cursor do the work on parallel branches. I review the diffs, run the tests and ship." />
-  </picture>
+  <img src="./assets/agent-flow.svg" width="100%" alt="Workflow: I write the spec and approve the plan. Claude Code, Codex and Cursor build in parallel. I review the diffs, run the tests and ship." />
 </p>
 
 Every feature starts as a written spec, usually with GitHub Spec Kit. Agents plan and implement it, and nothing ships until I've reviewed the diff and the tests pass.
@@ -44,29 +41,29 @@ I also build small browser tools for front-end teams, including [UA RTL Audit](h
 ## Toolkit
 
 **Front end**<br>
-![React](https://img.shields.io/badge/React-2438D6?style=flat-square&logo=react&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-2438D6?style=flat-square&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-2438D6?style=flat-square&logo=typescript&logoColor=white)
-![TanStack Query](https://img.shields.io/badge/TanStack_Query-2438D6?style=flat-square&logo=reactquery&logoColor=white)
-![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-2438D6?style=flat-square&logo=redux&logoColor=white)
-![Zustand](https://img.shields.io/badge/Zustand-2438D6?style=flat-square)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-2438D6?style=flat-square&logo=tailwindcss&logoColor=white)
-![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-2438D6?style=flat-square&logo=shadcnui&logoColor=white)
+![React](https://img.shields.io/badge/React-14224A?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-14224A?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-14224A?style=flat-square&logo=typescript&logoColor=white)
+![TanStack Query](https://img.shields.io/badge/TanStack_Query-14224A?style=flat-square&logo=reactquery&logoColor=white)
+![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-14224A?style=flat-square&logo=redux&logoColor=white)
+![Zustand](https://img.shields.io/badge/Zustand-14224A?style=flat-square)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-14224A?style=flat-square&logo=tailwindcss&logoColor=white)
+![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-14224A?style=flat-square&logo=shadcnui&logoColor=white)
 
 **AI and agents**<br>
-![Claude Code](https://img.shields.io/badge/Claude_Code-2438D6?style=flat-square&logo=claude&logoColor=white)
-![Codex](https://img.shields.io/badge/Codex-2438D6?style=flat-square)
-![Cursor](https://img.shields.io/badge/Cursor-2438D6?style=flat-square&logo=cursor&logoColor=white)
-![OpenCode](https://img.shields.io/badge/OpenCode-2438D6?style=flat-square)
-![MCP](https://img.shields.io/badge/MCP-2438D6?style=flat-square&logo=modelcontextprotocol&logoColor=white)
-![GitHub Spec Kit](https://img.shields.io/badge/Spec_Kit-2438D6?style=flat-square&logo=github&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-14224A?style=flat-square&logo=claude&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-14224A?style=flat-square)
+![Cursor](https://img.shields.io/badge/Cursor-14224A?style=flat-square&logo=cursor&logoColor=white)
+![OpenCode](https://img.shields.io/badge/OpenCode-14224A?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-14224A?style=flat-square&logo=modelcontextprotocol&logoColor=white)
+![GitHub Spec Kit](https://img.shields.io/badge/Spec_Kit-14224A?style=flat-square&logo=github&logoColor=white)
 
 **Back end and delivery**<br>
-![Node.js](https://img.shields.io/badge/Node.js-2438D6?style=flat-square&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-2438D6?style=flat-square&logo=nestjs&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-2438D6?style=flat-square&logo=mongodb&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-2438D6?style=flat-square&logo=graphql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2438D6?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2438D6?style=flat-square&logo=githubactions&logoColor=white)
-![Jest](https://img.shields.io/badge/Jest-2438D6?style=flat-square&logo=jest&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2438D6?style=flat-square)
+![Node.js](https://img.shields.io/badge/Node.js-14224A?style=flat-square&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-14224A?style=flat-square&logo=nestjs&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-14224A?style=flat-square&logo=mongodb&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-14224A?style=flat-square&logo=graphql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-14224A?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-14224A?style=flat-square&logo=githubactions&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-14224A?style=flat-square&logo=jest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-14224A?style=flat-square)
