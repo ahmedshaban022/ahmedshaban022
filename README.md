@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" width="100%" alt="Ahmed Shaban (أحمد شعبان), front-end engineer shipping with AI agents" />
+  <img src="./assets/banner-animated.svg" width="100%" alt="Ahmed Shaban (أحمد شعبان), front-end engineer shipping with AI agents" />
 </p>
 
 I'm a front-end engineer with 4+ years of experience shipping production apps in **React, Next.js and TypeScript**, many of them bilingual in Arabic and English. I work with AI agents every day: they write a lot of the code, and I own the spec, the review and the result.
